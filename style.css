@@ -398,8 +398,8 @@ html[lang=en] .lpanel q{quotes:"“" "”"}
 .fwa svg{width:18px;height:18px}
 .fcopy{text-align:center;font-size:12.5px;color:#9FB6C8;background:#0F2A3C;margin:14px 0 0;padding:12px}
 .foot-site~.nav{position:fixed}
-main.wrap{padding-bottom:0}
-body:not(.th-x) main.wrap{padding-bottom:20px}
+main.wrap{padding-bottom:110px}
+main.wrap.hasfoot{padding-bottom:20px}
 .foot-site{padding-bottom:70px}
 @media (prefers-reduced-motion:reduce){.scene .cloud,.scene .sun,.scene .balloon{animation:none}}
 @media (max-width:600px){.scene .balloon{display:none}.scene-kids{bottom:30px}}
@@ -477,3 +477,9 @@ body.th-rep{--bgc:#FFF6E0;--top:#C98B05}
   .rep-path div{opacity:1}.rep-path div:not(.lit){opacity:.35}
 }
 @media (prefers-reduced-motion:reduce){.rep-cert,.rep-grid .card,.rep-badges span,.rep-stamp.on,.rbar i,.rep-cert h1{animation:none}}
+
+/* 評估表未答題目：標紅提示 */
+.fbq.miss,.field.miss{outline:3px solid #E05A47;outline-offset:6px;border-radius:12px;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#ferr{margin-top:10px;font-weight:700}
+@media (prefers-reduced-motion:reduce){.fbq.miss,.field.miss{animation:none}}

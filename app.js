@@ -86,12 +86,13 @@
       repMissions: ['問問孩子：$100 裏你最看重哪一個用途？為甚麼？', '一起找找：家裏哪一樣東西是靠工作換來的？', '儲蓄目標達成了沒有？還差多少？可以怎樣做？', '下次買東西前，一起用孩子的「購買前三問」試一次。'],
       repW1: '我最看重的用途：', repW2: '小店第二輪淨收入：', repSkill: '我想提升：', repW3: '儲蓄目標：', repRate: '達標率', repQ: '我的購買前三問', repRule: '我的生活原則：',
       codeT: '輸入報告碼', codeTip: '這個暱稱已經有報告碼。請輸入你的 4 位數報告碼（忘記了可以問老師）。', codeIn: '4 位數報告碼', codeGo: '確定', codeErr: '請輸入 4 位數字。',
+      pHow: '孩子在報告頁最下面有一個 4 位數「報告碼」。輸入組別、暱稱和報告碼，就能看到孩子的報告，並給孩子留言鼓勵。',
       pCode: '報告碼（孩子帶回家的 4 位數字）', pNeed: '請輸入孩子的暱稱和 4 位數報告碼。', pCheerT: '給孩子的鼓勵', pCheerPh: '例如：你為儲蓄目標堅持了八個星期，爸爸媽媽很欣賞你！',
       pCheerSend: '送出鼓勵', pCheerOk: '已送出！孩子下次打開報告就會看到。', pThen: '看完報告，請花兩分鐘填寫下面的課後評估表，幫助我們改善課程。', pThenBtn: '填寫課後評估表',
       fpTitle: '我的四堂足跡', fpHope: '最終，我們希望學生…', notYet: ws => `還沒有提交 ${ws}。`,
       fp1: r => `價格是 ${r['價格是']}，價值是 ${r['價值是']}。`, fp2: r => `我想提升：${r['想提升的技能']}｜第一步：${r['第一步']}`,
       fp3: r => `目標：$${r['目標金額']} ${r['目標用途']}｜達標率 ${r['達標率']}%`, fp4: r => `生活原則：${r['生活原則']}`,
-      pTitle: '家長角落', pSub: '給父母的話', pLook: '看看孩子寫了甚麼', childNick: '孩子的暱稱', view: '查看', needChild: '請輸入孩子的暱稱。',
+      pTitle: '家長角落', pSub: '給父母的話', pLook: '📜 看孩子的財商成長報告', childNick: '孩子的暱稱', view: '查看', needChild: '請輸入孩子的暱稱。',
       pGoal: '儲蓄目標：', pRate: r => `（達標率 ${r}%）`, pQ: '購買前三問：', pRule: '生活原則：', pNone: '暫時未有紀錄，請確認組別和暱稱。', books: '延伸讀物',
       // teacher
       tLesson: i => `第 ${i} 堂`, qr: 'QR 碼', tConsole: t => `導師控制台｜${t}`, every: s => `每 ${s} 秒自動更新`, updated: t => `最後更新 ${t}`,
@@ -146,12 +147,13 @@
       repMissions: ['Ask your child: which use of the $100 matters most to you, and why?', 'Look around together: which things at home were paid for by work?', 'Has the savings goal been reached? How much is left, and what could help?', 'Next time you shop, try your child’s three questions before buying together.'],
       repW1: 'What I value most: ', repW2: 'Shop net income, round 2: ', repSkill: 'Skill to build: ', repW3: 'Savings goal: ', repRate: 'reached', repQ: 'My three questions before buying', repRule: 'My rule to live by: ',
       codeT: 'Enter your report code', codeTip: 'This nickname already has a report code. Enter your 4-digit code (ask your teacher if you forgot).', codeIn: '4-digit report code', codeGo: 'OK', codeErr: 'Enter 4 digits.',
+      pHow: 'At the bottom of your child’s report page there is a 4-digit report code. Enter the group, nickname and report code to see the report and leave your child a message.',
       pCode: 'Report code (the 4 digits your child brought home)', pNeed: 'Enter your child’s nickname and the 4-digit report code.', pCheerT: 'A message for your child', pCheerPh: 'For example: You kept saving for eight weeks. We are proud of you!',
       pCheerSend: 'Send message', pCheerOk: 'Sent. Your child will see it next time they open the report.', pThen: 'Now please take two minutes to fill in the feedback form below. It helps us improve the course.', pThenBtn: 'Fill in the feedback form',
       fpTitle: 'My four-lesson journey', fpHope: 'In the end, we hope you can…', notYet: ws => `${ws} not submitted yet.`,
       fp1: r => `Price is ${r['價格是']}; value is ${r['價值是']}.`, fp2: r => `Skill to build: ${r['想提升的技能']} · First step: ${r['第一步']}`,
       fp3: r => `Goal: $${r['目標金額']} for ${r['目標用途']} · ${r['達標率']}% reached`, fp4: r => `My rule: ${r['生活原則']}`,
-      pTitle: 'For parents', pSub: 'A note for parents', pLook: 'See what your child wrote', childNick: 'Your child’s nickname', view: 'View', needChild: 'Enter your child’s nickname.',
+      pTitle: 'For parents', pSub: 'A note for parents', pLook: '📜 See your child’s money growth report', childNick: 'Your child’s nickname', view: 'View', needChild: 'Enter your child’s nickname.',
       pGoal: 'Savings goal: ', pRate: r => ` (${r}% reached)`, pQ: 'Three questions before buying:', pRule: 'Rule to live by: ', pNone: 'No records yet. Check the group and nickname.', books: 'Further reading',
       tLesson: i => `Lesson ${i}`, qr: 'QR code', tConsole: t => `Teacher console · ${t}`, every: s => `Refreshes every ${s} seconds`, updated: t => `Last updated ${t}`,
       submitted: ws => `📝 ${ws} submitted`, copies: n => `${n}`, rank100: '💰 Average $100 ranking (longer = valued more)', rank50: '💵 Average ranking with only $50', rankN: m => `#${m}`,
@@ -276,7 +278,7 @@
         <button class="chip" id="lang" aria-label="Language">${isEN() ? '中文' : 'EN'}</button>
         ${u && !opts.noUser ? `<button class="chip" id="who">${esc(t('group')(u.group))}${SEP()}${esc(u.nick)}</button>` : ''}</header>
       ${LIVE ? '' : `<div class="demo">${esc(t('demo'))}</div>`}
-      <main class="wrap ${opts.wide ? 'wide' : ''}">${body}</main>${opts.foot ? footerHtml() : ''}${nav}${opts.wa ? `<a class="wa" href="${waLink()}" target="_blank" rel="noopener">${WA_ICON}<span>${esc(t('wa'))}</span></a>` : ''}`;
+      <main class="wrap ${opts.wide ? 'wide' : ''} ${opts.foot ? 'hasfoot' : ''}">${body}</main>${opts.foot ? footerHtml() : ''}${nav}${opts.wa ? `<a class="wa" href="${waLink()}" target="_blank" rel="noopener">${WA_ICON}<span>${esc(t('wa'))}</span></a>` : ''}`;
     $('#lang').onclick = () => setLang(isEN() ? 'zh' : 'en');
     const who = $('#who');
     if (who) who.onclick = () => { store.set('fq_user', null); location.hash = '#/login'; route(); };
@@ -808,8 +810,8 @@
       <section class="card"><h2>${t('pSub')}</h2><p>${esc(P.intro)}</p>
         ${P.tips.map(([a, b]) => `<div class="node" style="margin-top:8px;--cl:#FFF5D6;--c:#B5651D"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}
         <p style="margin-top:10px">${esc(P.end)}</p></section>
-      <section class="card"><h2>${t('pLook')}</h2>
-        <div class="row"><select id="pg" style="width:auto">${groups.map(g => `<option value="${g}">${t('groupOpt')(g)}</option>`).join('')}</select>
+      <section class="card" id="plook"><h2>${t('pLook')}</h2><p class="muted">${esc(t('pHow'))}</p>
+        <div class="row" style="margin-top:8px"><select id="pg" style="width:auto">${groups.map(g => `<option value="${g}">${t('groupOpt')(g)}</option>`).join('')}</select>
           <input class="in" id="pn" style="flex:1" placeholder="${esc(t('childNick'))}"></div>
         <div class="row" style="margin-top:8px"><input class="in" id="pc" inputmode="numeric" maxlength="4" style="flex:1" placeholder="${esc(t('pCode'))}"><button class="btn sm" id="pgo">${t('view')}</button></div></section>
       <div id="pres" class="rep"></div>
@@ -847,10 +849,10 @@
       <div class="row field"><select id="fg" style="width:auto"><option value="">${t('choose')}</option>${groups.map(g => `<option value="${g}">${t('groupOpt')(g)}</option>`).join('')}</select>
         <input class="in" id="fn" style="flex:1" maxlength="20" placeholder="${esc(t('fbChild'))}"></div>
       <p class="muted" style="margin-top:10px">${esc(t('fbScale'))}</p>
-      ${C.feedback.items.map((it, i) => `<div class="fbq"><b>${i + 1}. ${esc(it)}</b>
+      ${C.feedback.items.map((it, i) => `<div class="fbq" id="fq-${i}"><b>${i + 1}. ${esc(it)}</b>
         <div class="fbrow"><span>${t('fbBefore')}</span>${seg('b' + i)}</div><div class="fbrow"><span>${t('fbAfter')}</span>${seg('a' + i)}</div></div>`).join('')}
-      <div class="fbq"><b>${esc(t('fbSat'))}</b><div class="fbrow"><span></span>${seg('sat')}</div></div>
-      <div class="field"><label>${esc(t('fbRec'))}</label><div>${['會', '可能會', '不會'].map(o => `<label class="pill"><input type="radio" name="rec" value="${o}">${esc(v(o))}</label>`).join('')}</div></div>
+      <div class="fbq" id="fq-sat"><b>${esc(t('fbSat'))}</b><div class="fbrow"><span></span>${seg('sat')}</div></div>
+      <div class="field" id="fq-rec"><label>${esc(t('fbRec'))}</label><div>${['會', '可能會', '不會'].map(o => `<label class="pill"><input type="radio" name="rec" value="${o}">${esc(v(o))}</label>`).join('')}</div></div>
       <div class="field"><label>${esc(t('fbChange'))}</label><textarea id="fchg" maxlength="300"></textarea></div>
       <div class="field"><label>${esc(t('fbSuggest'))}</label><textarea id="fsug" maxlength="300"></textarea></div>
       <label class="pill" style="margin-top:10px"><input type="checkbox" id="fok">${esc(t('fbConsent'))}</label>
@@ -860,21 +862,25 @@
     const card = $('#fbcard'); if (!card) return;
     const pick = n => (card.querySelector(`input[name="${n}"]:checked`) || {}).value;
     card.addEventListener('change', () => { $('#ferr').textContent = ''; });
+    // 未答的題目：標紅並捲到該題，避免錯誤訊息被遮住而以為「沒有反應」
+    const miss = id => { card.querySelectorAll('.fbq.miss,.field.miss').forEach(x => x.classList.remove('miss')); const q = $('#' + id); q.classList.add('miss'); $('#ferr').textContent = t('fbErr'); q.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+    card.addEventListener('change', e => { const q = e.target.closest('.miss'); if (q) q.classList.remove('miss'); });
     $('#fsend').onclick = async () => {
       const keys = ZH.feedback.keys, data = {};
       for (let i = 0; i < keys.length; i++) {
         const b = pick('b' + i), a = pick('a' + i);
-        if (!b || !a) { $('#ferr').textContent = t('fbErr'); return; }
+        if (!b || !a) return miss('fq-' + i);
         data[keys[i] + '_課前'] = +b; data[keys[i] + '_現在'] = +a; data[keys[i] + '_改變'] = a - b;
       }
-      if (!pick('sat') || !pick('rec')) { $('#ferr').textContent = t('fbErr'); return; }
+      if (!pick('sat')) return miss('fq-sat');
+      if (!pick('rec')) return miss('fq-rec');
       Object.assign(data, { '滿意度': +pick('sat'), '會推薦': pick('rec'), '最明顯改變': $('#fchg').value.trim(), '改善建議': $('#fsug').value.trim(), '同意匿名引用': $('#fok').checked ? '同意' : '不同意' });
       $('#fsend').disabled = true;
       const r = await api({ action: 'feedback', group: $('#fg').value, nick: $('#fn').value.trim(), data });
       $('#fsend').disabled = false;
-      if (!r.ok) { $('#ferr').textContent = r.error || t('subFail'); return; }
+      if (!r.ok) { $('#ferr').textContent = r.error || t('subFail'); $('#ferr').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       $('#fsend').hidden = true;
-      $('#fdone').innerHTML = `<div class="okmsg">${esc(t('fbOk'))}</div>`;
+      $('#fdone').innerHTML = `<div class="okmsg">${esc(t('fbOk'))}</div>`; $('#fdone').scrollIntoView({ behavior: 'smooth', block: 'center' });
       confetti($('#fdone'));
     };
   }
