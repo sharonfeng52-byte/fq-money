@@ -79,6 +79,15 @@
       threeQ: '我的購買前三問', qN: i => `第 ${i} 問`, rule: '四堂足跡：我的一個生活原則', rulePh: '我的生活原則',
       errDec: s => `請為「${s}」作出決定。`, errQ: '請寫好購買前三問。', errRule: '請寫下你的一個生活原則。',
       // footprint / parents
+      report: '報告', repTitle: '我的財商成長報告', repTag: '財商成長報告', repDone: n => `完成 ${n}／4 堂`, repStamp: '財商小達人', repKeep: '繼續加油！',
+      repBadges: '我的七法徽章', repPath: '我的六步路徑', repNote: '老師寄語', repNoNote: '老師正在寫給你的話，稍後再來看看。',
+      repCheer: '爸爸媽媽的鼓勵', repNoCheer: '把報告碼帶回家，請爸爸媽媽在「家長角落」留言給你。', repCode: '我的報告碼', repCodeTip: '把這個號碼帶回家，爸爸媽媽在「家長角落」輸入組別、暱稱和報告碼，就能看到你的報告。',
+      repNoCode: '提交第一張工作紙後就會有報告碼。', repPrint: '列印／儲存報告', repOpen: '📜 看我的財商成長報告', repMission: '親子小任務',
+      repMissions: ['問問孩子：$100 裏你最看重哪一個用途？為甚麼？', '一起找找：家裏哪一樣東西是靠工作換來的？', '儲蓄目標達成了沒有？還差多少？可以怎樣做？', '下次買東西前，一起用孩子的「購買前三問」試一次。'],
+      repW1: '我最看重的用途：', repW2: '小店第二輪淨收入：', repSkill: '我想提升：', repW3: '儲蓄目標：', repRate: '達標率', repQ: '我的購買前三問', repRule: '我的生活原則：',
+      codeT: '輸入報告碼', codeTip: '這個暱稱已經有報告碼。請輸入你的 4 位數報告碼（忘記了可以問老師）。', codeIn: '4 位數報告碼', codeGo: '確定', codeErr: '請輸入 4 位數字。',
+      pCode: '報告碼（孩子帶回家的 4 位數字）', pNeed: '請輸入孩子的暱稱和 4 位數報告碼。', pCheerT: '給孩子的鼓勵', pCheerPh: '例如：你為儲蓄目標堅持了八個星期，爸爸媽媽很欣賞你！',
+      pCheerSend: '送出鼓勵', pCheerOk: '已送出！孩子下次打開報告就會看到。', pThen: '看完報告，請花兩分鐘填寫下面的課後評估表，幫助我們改善課程。', pThenBtn: '填寫課後評估表',
       fpTitle: '我的四堂足跡', fpHope: '最終，我們希望學生…', notYet: ws => `還沒有提交 ${ws}。`,
       fp1: r => `價格是 ${r['價格是']}，價值是 ${r['價值是']}。`, fp2: r => `我想提升：${r['想提升的技能']}｜第一步：${r['第一步']}`,
       fp3: r => `目標：$${r['目標金額']} ${r['目標用途']}｜達標率 ${r['達標率']}%`, fp4: r => `生活原則：${r['生活原則']}`,
@@ -130,6 +139,15 @@
       cheapest: (k, p) => `Cheapest: Shop ${k} ($${p}). But is the cheapest always the best value?`, changed: 'When the situation changed, when did my answer change?',
       threeQ: 'My three questions before buying', qN: i => `Question ${i}`, rule: 'My four-lesson journey: one rule I’ll live by', rulePh: 'My rule',
       errDec: s => `Make a choice for “${s}”.`, errQ: 'Write all three questions.', errRule: 'Write one rule you’ll live by.',
+      report: 'Report', repTitle: 'My money growth report', repTag: 'Money growth report', repDone: n => `${n} of 4 lessons done`, repStamp: 'Money Star', repKeep: 'Keep going!',
+      repBadges: 'My green money badges', repPath: 'My six-step path', repNote: 'A note from your teacher', repNoNote: 'Your teacher is writing you a note. Check back soon.',
+      repCheer: 'From Mum and Dad', repNoCheer: 'Take your report code home and ask your parents to leave you a message in For parents.', repCode: 'My report code', repCodeTip: 'Take this number home. Your parents enter your group, nickname and report code in For parents to see your report.',
+      repNoCode: 'You get a report code after your first worksheet.', repPrint: 'Print or save report', repOpen: '📜 See my money growth report', repMission: 'Family mini-missions',
+      repMissions: ['Ask your child: which use of the $100 matters most to you, and why?', 'Look around together: which things at home were paid for by work?', 'Has the savings goal been reached? How much is left, and what could help?', 'Next time you shop, try your child’s three questions before buying together.'],
+      repW1: 'What I value most: ', repW2: 'Shop net income, round 2: ', repSkill: 'Skill to build: ', repW3: 'Savings goal: ', repRate: 'reached', repQ: 'My three questions before buying', repRule: 'My rule to live by: ',
+      codeT: 'Enter your report code', codeTip: 'This nickname already has a report code. Enter your 4-digit code (ask your teacher if you forgot).', codeIn: '4-digit report code', codeGo: 'OK', codeErr: 'Enter 4 digits.',
+      pCode: 'Report code (the 4 digits your child brought home)', pNeed: 'Enter your child’s nickname and the 4-digit report code.', pCheerT: 'A message for your child', pCheerPh: 'For example: You kept saving for eight weeks. We are proud of you!',
+      pCheerSend: 'Send message', pCheerOk: 'Sent. Your child will see it next time they open the report.', pThen: 'Now please take two minutes to fill in the feedback form below. It helps us improve the course.', pThenBtn: 'Fill in the feedback form',
       fpTitle: 'My four-lesson journey', fpHope: 'In the end, we hope you can…', notYet: ws => `${ws} not submitted yet.`,
       fp1: r => `Price is ${r['價格是']}; value is ${r['價值是']}.`, fp2: r => `Skill to build: ${r['想提升的技能']} · First step: ${r['第一步']}`,
       fp3: r => `Goal: $${r['目標金額']} for ${r['目標用途']} · ${r['達標率']}% reached`, fp4: r => `My rule: ${r['生活原則']}`,
@@ -169,9 +187,18 @@
       switch (q.action) {
         case 'config': return { ok: true, open: d.open };
         case 'submit': {
+          d.rep = d.rep || [];
+          let rp = d.rep.find(mine);
+          if (rp && String(rp['報告碼']) !== String(q.code || '')) return { ok: false, needCode: true, error: '這個暱稱已有同學使用。請輸入你的報告碼，或換一個暱稱。' };
+          if (!rp) { rp = { '組別': q.group, '暱稱': q.nick, '報告碼': String(1000 + Math.floor(Math.random() * 9000)), '老師寄語': '', '家長鼓勵': '' }; d.rep.push(rp); }
           const tb = d[q.sheet]; const row = Object.assign({ '時間': now, '組別': q.group, '暱稱': q.nick }, q.data);
           const i = tb.findIndex(mine); if (i >= 0) tb[i] = row; else tb.push(row);
-          this.save(d); return { ok: true };
+          this.save(d); return { ok: true, code: rp['報告碼'] };
+        }
+        case 'cheer': {
+          const rp = (d.rep || []).find(mine);
+          if (!rp || String(rp['報告碼']) !== String(q.code || '')) return { ok: false, error: '報告碼不正確。' };
+          rp['家長鼓勵'] = String(q.text || '').slice(0, 200); this.save(d); return { ok: true };
         }
         case 'vote': {
           const row = { '時間': now, '堂': q.lesson, '投票': q.poll, '階段': q.phase, '組別': q.group, '暱稱': q.nick, '選擇': q.choice };
@@ -192,8 +219,11 @@
           this.save(d); return { ok: true };
         }
         case 'feedbackList': return { ok: true, rows: (d.fb || []).map(r => { const o = Object.assign({}, r); delete o['孩子暱稱']; return o; }) };
-        case 'mine': {
-          const out = { ok: true, walls: d.walls.filter(mine), votes: d.votes.filter(mine) };
+        case 'mine': case 'report': {
+          const strict = q.action === 'report'; const rp = (d.rep || []).find(mine);
+          if ((rp || strict) && (!rp || String(rp['報告碼']) !== String(q.code || ''))) return { ok: false, needCode: true, error: strict ? '組別、暱稱或報告碼不正確。' : '請輸入你的報告碼。' };
+          const out = { ok: true, note: rp ? rp['老師寄語'] : '', cheer: rp ? rp['家長鼓勵'] : '' };
+          if (!strict) { out.walls = d.walls.filter(mine); out.votes = d.votes.filter(mine); }
           ['W1', 'W2', 'W3', 'W4'].forEach(k => { out[k] = d[k].find(mine) || null; });
           return out;
         }
@@ -207,7 +237,7 @@
     if (!LIVE) return Demo.handle(q);
     try {
       let r;
-      if (['config', 'summary', 'mine', 'feedbackList'].includes(q.action)) {
+      if (['config', 'summary', 'mine', 'report', 'feedbackList'].includes(q.action)) {
         const u = new URL(CFG.SCRIPT_URL);
         Object.keys(q).forEach(k => u.searchParams.set(k, q[k]));
         r = await fetch(u.toString());
@@ -216,13 +246,22 @@
         r = await fetch(CFG.SCRIPT_URL, { method: 'POST', body: JSON.stringify(q) });
       }
       const j = await r.json();
-      if (!j.ok && isEN()) j.error = t('net');
+      if (!j.ok && isEN()) j.error = j.needCode ? t('codeTip') : t('net');
       return j;
     } catch (e) {
       return { ok: false, error: t('net') };
     }
   }
-  const withUser = q => { const u = user(); return Object.assign({ group: u.group, nick: u.nick }, q); };
+  const codeKey = () => { const u = user(); return `fq_code_${u.group}_${u.nick}`; };
+  const myCode = () => store.get(codeKey(), '');
+  const withUser = q => { const u = user(); return Object.assign({ group: u.group, nick: u.nick, code: myCode() }, q); };
+  // 輸入報告碼（換裝置或撞名時）
+  const codeBox = () => `<section class="card codebox"><h2>🔑 ${t('codeT')}</h2><p>${esc(t('codeTip'))}</p>
+    <div class="row"><input class="in" id="codein" inputmode="numeric" maxlength="4" style="flex:1" placeholder="${esc(t('codeIn'))}"><button class="btn sm" id="codego">${t('codeGo')}</button></div><p class="err" id="codeerr"></p></section>`;
+  function bindCode(el) {
+    el.innerHTML = codeBox();
+    $('#codego').onclick = () => { const c = $('#codein').value.trim(); if (!/^\d{4}$/.test(c)) { $('#codeerr').textContent = t('codeErr'); return; } store.set(codeKey(), c); route(); };
+  }
 
   // ---------- 版面 ----------
   function shell(body, opts = {}) {
@@ -230,7 +269,7 @@
     // 每一頁有自己的顏色世界：首頁黃、各堂用該堂顏色、足跡綠、家長粉紅
     document.body.className = 'th ' + (opts.theme || 'th-home');
     const nav = opts.noNav ? '' : `<nav class="nav">
-      ${[['home', '🏠'], ['footprint', '👣'], ['parents', '👪']].map(([h, i]) =>
+      ${[['home', '🏠'], ['footprint', '👣'], ['report', '📜'], ['parents', '👪']].map(([h, i]) =>
         `<a href="#/${h}" class="${opts.on === h ? 'on' : ''}"><i>${i}</i>${t(h)}</a>`).join('')}</nav>`;
     app.innerHTML = `
       <header class="top"><a href="#/home">${esc(t('brand'))}</a><span class="sp"></span>
@@ -373,7 +412,9 @@
     shell(`${hero(C.title, C.mainline)}
       <section class="card" style="--c:var(--g);--cb:var(--gb)"><h2>${t('badges')(b.n)}</h2>${b.html}
         <p class="muted" style="margin-top:6px">${esc(t('badgeTip'))}</p></section>
+      <div id="codeslot"></div>
       <div id="lessons">${[1, 2, 3, 4].map(n => lessonCard(n, d, true)).join('')}</div>
+      ${Object.keys(d).length ? `<a class="btn full rep-go" href="#/report">${esc(t('repOpen'))}</a>` : ''}
       <a class="btn ghost full" style="display:block;text-align:center;text-decoration:none" href="#/intro">${esc(C.intro.back)}</a>
       <div class="gold">${quote(C.motto)}</div>`, { on: 'home', wa: true, foot: true });
     const cfg = await api({ action: 'config' });
@@ -383,7 +424,7 @@
     if (m.ok) {
       const nd = {}; [1, 2, 3, 4].forEach(n => { if (m['W' + n]) nd[n] = true; });
       store.set('fq_done', Object.assign(d, nd));
-    }
+    } else if (m.needCode && $('#codeslot')) bindCode($('#codeslot'));
   }
   const quote = s => isEN() ? `“${esc(s)}”` : `「${esc(s)}」`;
   function lessonCard(n, d, open) {
@@ -526,9 +567,10 @@
       $('#send').disabled = true; $('#send').textContent = t('sending');
       const r = await api(withUser({ action: 'submit', sheet: 'W' + n, data: res.data }));
       $('#send').disabled = false; $('#send').textContent = t('resubmit');
-      if (!r.ok) { $('#wserr').textContent = r.error || t('subFail'); return; }
+      if (!r.ok) { $('#wserr').textContent = r.error || t('subFail'); if (r.needCode) { const b = document.createElement('div'); $('#wserr').after(b); bindCode(b); } return; }
+      if (r.code) store.set(codeKey(), String(r.code));
       const d = done(); d[n] = true; store.set('fq_done', d);
-      $('#wsok').innerHTML = `<div class="okmsg">${t('subOk')}</div><div class="badges popin" style="margin-top:8px">${WS_METHODS[n].map((m, i) => `<span style="--i:${i}">${icon('g' + m)}</span>`).join('')}</div>`;
+      $('#wsok').innerHTML = `<div class="okmsg">${t('subOk')}</div><div class="badges popin" style="margin-top:8px">${WS_METHODS[n].map((m, i) => `<span style="--i:${i}">${icon('g' + m)}</span>`).join('')}</div><a class="btn full rep-go" href="#/report">${esc(t('repOpen'))}</a>`;
       confetti($('#send'));
       $('#wsok').scrollIntoView({ behavior: 'smooth' });
     };
@@ -709,11 +751,54 @@
       <div id="fp"><p class="muted" style="margin-top:14px">${t('loading')}</p></div>`, { on: 'footprint', theme: 'th-fp' });
     const m = await api(withUser({ action: 'mine' }));
     if (!$('#fp')) return;
-    if (!m.ok) { $('#fp').innerHTML = `<p class="err">${esc(m.error)}</p>`; return; }
+    if (!m.ok) { if (m.needCode) bindCode($('#fp')); else $('#fp').innerHTML = `<p class="err">${esc(m.error)}</p>`; return; }
     $('#fp').innerHTML = [1, 2, 3, 4].map(n => {
       const L = C.lessons[n], r = m['W' + n];
       return `<section class="card ${L.cls}"><h2><span class="n">${n}</span>${esc(L.title)}</h2>${r ? `<p>${esc(t('fp' + n)(r))}</p>` : `<p class="muted">${esc(t('notYet')(L.ws))}</p>`}</section>`;
-    }).join('');
+    }).join('') + `<a class="btn full rep-go" href="#/report">${esc(t('repOpen'))}</a>`;
+  }
+
+
+  // ---------- 我的財商成長報告（學生）／孩子課後報告（家長）----------
+  function reportHtml(m, o) {
+    const ws = [1, 2, 3, 4].filter(n => m['W' + n]);
+    const got = new Set(); ws.forEach(n => WS_METHODS[n].forEach(x => got.add(x)));
+    const lit = ws.length >= 4 ? 6 : Math.round(ws.length * 1.5);
+    const w1 = m.W1, w2 = m.W2, w3 = m.W3, w4 = m.W4;
+    const top = w1 ? String(w1['$100排序'] || '').split(/[>＞,，、|｜]/).map(x => x.trim()).filter(Boolean)[0] : '';
+    const rate = w3 ? Math.max(0, Math.min(100, Math.round(num(w3['達標率'])))) : 0;
+    const line = (k, x) => `<p><b>${esc(t(k))}</b>${esc(x)}</p>`;
+    const hi = {
+      1: w1 && `${top ? line('repW1', v(top)) : ''}<p>${esc(t('fp1')(w1))}</p>`,
+      2: w2 && `${line('repW2', '$' + num(w2['第二輪淨收入']))}${line('repSkill', w2['想提升的技能'] || '')}`,
+      3: w3 && `${line('repW3', '$' + w3['目標金額'] + ' ' + (w3['目標用途'] || ''))}<div class="rbar"><i style="width:${rate}%"></i><span>${rate}% ${esc(t('repRate'))}</span></div>`,
+      4: w4 && `<p><b>${esc(t('repQ'))}</b></p><ol>${[1, 2, 3].map(i => `<li>${esc(w4['購買前三問' + i] || '')}</li>`).join('')}</ol>${line('repRule', w4['生活原則'] || '')}`
+    };
+    return `<section class="rep-cert">
+        <div class="rep-ribbon">${esc(t('repTag'))}</div>
+        <h1>${esc(o.nick)}</h1><p class="rep-sub">${esc(t('groupOpt')(o.group))}${SEP()}${esc(t('repDone')(ws.length))}</p>
+        <div class="rep-badges">${[1, 2, 3, 4, 5, 6, 7].map((x, i) => `<span style="--i:${i}" title="${esc(C.methods[x].name)}">${icon('g' + x, got.has(x) ? '' : 'off')}</span>`).join('')}</div>
+        <div class="rep-stamp ${ws.length >= 4 ? 'on' : ''}">${esc(ws.length >= 4 ? t('repStamp') : t('repKeep'))}</div>
+      </section>
+      <div class="rep-grid">${[1, 2, 3, 4].map(n => { const L = C.lessons[n]; return `<section class="card rep-l ${L.cls}" style="--i:${n}">
+        <h2><img src="${art('m' + n)}" alt="">${esc(L.title)}</h2>${hi[n] || `<p class="muted">${esc(t('notYet')(L.ws))}</p>`}</section>`; }).join('')}</div>
+      <section class="card"><h2>${t('repPath')}</h2><div class="path rep-path">${C.path.map((x, i) => `<div class="${i < lit ? 'lit' : ''}">${icon('p' + (i + 1))}${esc(x)}</div>`).join('')}</div></section>
+      <section class="card rep-note"><h2>✏️ ${t('repNote')}</h2><p class="${m.note ? 'hand' : 'muted'}">${esc(m.note || t('repNoNote'))}</p></section>
+      <section class="card rep-cheer"><h2>💌 ${t('repCheer')}</h2><div id="cheerbox"><p class="${m.cheer ? 'hand' : 'muted'}">${esc(m.cheer || (o.parent ? '' : t('repNoCheer')))}</p></div></section>
+      <section class="card"><h2>🏡 ${t('repMission')}</h2><ol class="rep-miss">${t('repMissions').map(x => `<li>${esc(x)}</li>`).join('')}</ol></section>`;
+  }
+
+  async function pageReport() {
+    shell(`<div id="rep" class="rep"><p class="muted" style="margin-top:20px">${t('loading')}</p></div>`, { on: 'report', theme: 'th-rep' });
+    const m = await api(withUser({ action: 'mine' }));
+    if (!$('#rep')) return;
+    if (!m.ok) { if (m.needCode) bindCode($('#rep')); else $('#rep').innerHTML = `<p class="err">${esc(m.error)}</p>`; return; }
+    const u = user(), code = myCode();
+    $('#rep').innerHTML = reportHtml(m, { nick: u.nick, group: u.group }) + `
+      <section class="card rep-code"><h2>🔑 ${t('repCode')}</h2>${code ? `<div class="code">${esc(code)}</div><p>${esc(t('repCodeTip'))}</p>` : `<p class="muted">${esc(t('repNoCode'))}</p>`}</section>
+      <button class="btn full noprint" id="prt">🖨️ ${t('repPrint')}</button>`;
+    $('#prt').onclick = () => window.print();
+    if ([1, 2, 3, 4].every(n => m['W' + n])) setTimeout(() => confetti($('.rep-stamp')), 600);
   }
 
   // ---------- 家長角落 ----------
@@ -725,19 +810,32 @@
         <p style="margin-top:10px">${esc(P.end)}</p></section>
       <section class="card"><h2>${t('pLook')}</h2>
         <div class="row"><select id="pg" style="width:auto">${groups.map(g => `<option value="${g}">${t('groupOpt')(g)}</option>`).join('')}</select>
-          <input class="in" id="pn" style="flex:1" placeholder="${esc(t('childNick'))}"><button class="btn sm" id="pgo">${t('view')}</button></div><div id="pres"></div></section>
+          <input class="in" id="pn" style="flex:1" placeholder="${esc(t('childNick'))}"></div>
+        <div class="row" style="margin-top:8px"><input class="in" id="pc" inputmode="numeric" maxlength="4" style="flex:1" placeholder="${esc(t('pCode'))}"><button class="btn sm" id="pgo">${t('view')}</button></div></section>
+      <div id="pres" class="rep"></div>
       <section class="card"><h2>${t('waCard')}</h2><p>${esc(t('waText'))}</p>
         <a class="btn full wa-btn" href="${waLink()}" target="_blank" rel="noopener">${WA_ICON}${esc(t('waBtn'))}</a></section>
       ${fbForm(groups)}
       <section class="card"><h2>${t('books')}</h2>${P.books.map(([a, b]) => `<p style="margin-top:6px"><b>${esc(a)}</b>${COL()}${esc(b)}</p>`).join('')}</section>
       <div class="gold">${quote(C.motto)}</div>`, { on: 'parents', theme: 'th-par', wa: true, foot: true });
     $('#pgo').onclick = async () => {
-      const nick = $('#pn').value.trim(); if (!nick) { $('#pres').innerHTML = `<p class="err">${t('needChild')}</p>`; return; }
-      const m = await api({ action: 'mine', group: $('#pg').value, nick });
-      const w4 = m.ok && m.W4, w3 = m.ok && m.W3;
-      $('#pres').innerHTML = (w3 || w4) ? `${w3 ? `<p style="margin-top:10px"><b>${t('pGoal')}</b>$${esc(w3['目標金額'])} ${esc(w3['目標用途'])}${esc(t('pRate')(w3['達標率']))}</p>` : ''}
-        ${w4 ? `<p><b>${t('pQ')}</b></p><ol style="margin-left:20px">${[1, 2, 3].map(i => `<li>${esc(w4['購買前三問' + i])}</li>`).join('')}</ol><p><b>${t('pRule')}</b>${esc(w4['生活原則'])}</p>` : ''}`
-        : `<p class="muted" style="margin-top:10px">${t('pNone')}</p>`;
+      const nick = $('#pn').value.trim(), code = $('#pc').value.trim(), group = $('#pg').value;
+      if (!nick || !/^\d{4}$/.test(code)) { $('#pres').innerHTML = `<p class="err">${t('pNeed')}</p>`; return; }
+      const m = await api({ action: 'report', group, nick, code });
+      if (!m.ok) { $('#pres').innerHTML = `<p class="err">${esc(isEN() ? t('pNeed') : m.error)}</p>`; return; }
+      $('#pres').innerHTML = reportHtml(m, { nick, group, parent: true }) + `<section class="card then"><p>${esc(t('pThen'))}</p><a class="btn full" href="#fbcard" id="tofb">${t('pThenBtn')}</a></section>`;
+      $('#cheerbox').insertAdjacentHTML('beforeend', `<textarea class="in" id="cheer" rows="3" maxlength="200" placeholder="${esc(t('pCheerPh'))}"></textarea>
+        <button class="btn sm" id="cheergo" style="margin-top:8px">${t('pCheerSend')}</button><p id="cheermsg"></p>`);
+      $('#cheergo').onclick = async () => {
+        const text = $('#cheer').value.trim(); if (!text) return;
+        $('#cheergo').disabled = true;
+        const r = await api({ action: 'cheer', group, nick, code, text });
+        $('#cheergo').disabled = false;
+        $('#cheermsg').className = r.ok ? 'okmsg' : 'err'; $('#cheermsg').textContent = r.ok ? t('pCheerOk') : (r.error || t('net'));
+        if (r.ok) { const p = $('#cheerbox p'); p.textContent = text; p.className = 'hand'; $('#cheer').value = ''; confetti($('#cheergo')); }
+      };
+      $('#tofb').onclick = e => { e.preventDefault(); const f = $('#fbcard'); if ($('#fg')) $('#fg').value = group; if ($('#fn')) $('#fn').value = nick; f && f.scrollIntoView({ behavior: 'smooth' }); };
+      $('#pres').scrollIntoView({ behavior: 'smooth' });
     };
     bindFb();
   }
@@ -901,6 +999,7 @@
     if (page === 'lesson') return pageLesson(+arg);
     if (page === 'ws') return pageWS(+arg);
     if (page === 'footprint') return pageFootprint();
+    if (page === 'report') return pageReport();
     if (page === 'login') { location.hash = '#/home'; return; }
     return pageHome();
   }

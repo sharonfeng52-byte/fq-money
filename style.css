@@ -432,3 +432,48 @@ body.th-par .card h2::after{--cb:#F4A6C3}
 body.th-par .card{border-top:6px solid #F4A6C3}
 @media (max-width:440px){.mini-t{max-width:66%;padding:14px}.mini-pic{width:112px;right:10px}}
 @media (prefers-reduced-motion:reduce){.mini .cloud{animation:none}}
+
+/* ===== 財商成長報告（學生／家長共用）===== */
+body.th-rep{--bgc:#FFF6E0;--top:#C98B05}
+.rep-cert{position:relative;margin:16px 0 6px;padding:34px 18px 24px;text-align:center;border-radius:26px;background:#fff;
+  border:4px solid #F0B429;box-shadow:0 0 0 7px #FFF6E0 inset,0 0 0 9px #F7D27A inset,0 8px 0 #E8B10E,0 14px 28px rgba(31,58,104,.15);overflow:hidden;animation:cardIn .6s var(--ease-out) both}
+.rep-cert::before,.rep-cert::after{content:"★";position:absolute;top:14px;font-size:22px;color:#F0B429}
+.rep-cert::before{left:22px}.rep-cert::after{right:22px}
+.rep-ribbon{display:inline-block;background:#E05A47;color:#fff;font-family:var(--font-head);font-weight:800;font-size:16px;padding:5px 22px;border-radius:6px;position:relative;box-shadow:0 3px 0 #B8402F}
+.rep-cert h1{font-family:var(--font-head);font-weight:800;color:#fff;font-size:clamp(38px,10vw,56px);line-height:1.15;margin-top:12px;
+  --o:var(--navy);text-shadow:3px 0 0 var(--o),-3px 0 0 var(--o),0 3px 0 var(--o),0 -3px 0 var(--o),2.2px 2.2px 0 var(--o),-2.2px 2.2px 0 var(--o),2.2px -2.2px 0 var(--o),-2.2px -2.2px 0 var(--o);animation:popTitle .7s var(--ease-bounce) .1s both}
+.rep-sub{font-weight:800;color:var(--navy);margin-top:4px}
+.rep-badges{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:14px}
+.rep-badges span{animation:badgePop .5s var(--ease-bounce) calc(.3s + var(--i)*.08s) both}
+.rep-badges .ic{width:42px;height:42px}
+.rep-stamp{display:inline-block;margin-top:16px;padding:6px 18px;border:3px dashed #9FB6C8;border-radius:14px;color:#6B7A99;font-family:var(--font-head);font-weight:800;font-size:18px;transform:rotate(-4deg)}
+.rep-stamp.on{border:3px solid #E05A47;color:#E05A47;background:#FFF1EE;font-size:22px;animation:stamp .5s var(--ease-bounce) .8s both}
+@keyframes stamp{from{transform:rotate(-4deg) scale(2.2);opacity:0}to{transform:rotate(-4deg) scale(1);opacity:1}}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:6px}
+.rep-grid .card{margin:0;border-top:6px solid var(--c);animation:cardIn .6s var(--ease-out) calc(.2s + var(--i)*.1s) both}
+.rep-l h2{gap:8px}.rep-l h2 img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--cm)}
+.rep-l p{margin-top:4px}.rep-l ol{margin:4px 0 4px 22px}
+.rbar{position:relative;height:24px;border-radius:12px;background:var(--cl,#FFF3C4);margin-top:8px;overflow:hidden;border:2px solid var(--cm)}
+.rbar i{position:absolute;inset:0 auto 0 0;background:var(--c);border-radius:10px;animation:grow 1.2s var(--ease-out) .5s both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rbar span{position:relative;display:block;text-align:center;font-weight:800;font-size:13px;line-height:20px;color:var(--navy)}
+.rep-path div{opacity:.35;filter:grayscale(1);transition:opacity .3s}
+.rep-path div.lit{opacity:1;filter:none}
+.hand{font-size:17px;font-weight:700;color:var(--navy);background:#FFFBEA;border-radius:12px;padding:10px 14px;border-left:0;line-height:1.7}
+.rep-note .hand{background:#EEF6FF}
+.rep-cheer .hand{background:#FDE8F0}
+.rep-miss{margin-left:22px}.rep-miss li{margin:5px 0}
+.rep-code .code{font-family:var(--font-head);font-weight:800;font-size:44px;letter-spacing:.3em;color:#E05A47;text-align:center;background:#FFF1EE;border:3px dashed #F4A08F;border-radius:16px;padding:4px 0 0 .3em;margin:6px 0 8px}
+.rep-go{display:block;text-align:center;text-decoration:none;margin-top:12px;background:#F0B429;color:var(--navy);box-shadow:0 4px 0 #C99A12}
+.codebox{border:3px solid #F0B429}
+.then{background:#E8F4FF;text-align:center}
+.then .btn{display:block;text-decoration:none;margin-top:8px}
+#cheer{width:100%;margin-top:8px;font:inherit;resize:vertical}
+@media print{
+  .top,.nav,.wa,.foot-site,.noprint,.stripe{display:none!important}
+  body.th{background:#fff}
+  .rep-cert,.card{box-shadow:none!important;break-inside:avoid}
+  .rep-cert,.rep-grid .card,.rep-badges span,.rep-cert h1,.rbar i{animation:none!important}
+  .rep-path div{opacity:1}.rep-path div:not(.lit){opacity:.35}
+}
+@media (prefers-reduced-motion:reduce){.rep-cert,.rep-grid .card,.rep-badges span,.rep-stamp.on,.rbar i,.rep-cert h1{animation:none}}
